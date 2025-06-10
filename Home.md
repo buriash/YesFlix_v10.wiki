@@ -24,6 +24,7 @@ El sistema se compone de:
 
 Puedes encontrar más detalles en las secciones correspondientes de esta Wiki:
 
+[Guia de Instalacion](./Guia-de-Instalacion)
 
 ## 🔍 Público Objetivo
 **YesFLix** está diseñado para:
