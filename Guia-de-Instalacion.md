@@ -49,6 +49,7 @@ sql
 Copiar
 Editar
 CREATE DATABASE yesflix_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
 (Opcional) Dejaremos el archivo SQL por si preferís importarlo.
 
 
