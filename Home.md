@@ -1,6 +1,6 @@
 
 # 🎬 Bienvenido a YesFLix Wiki
-**YesFLix **es una plataforma web social diseñada para compartir tus gustos favoritos en películas, series y canciones. Cada usuario puede registrarse, crear un perfil y comenzar a compartir contenido en páginas dedicadas por categoría. Esta Wiki tiene como objetivo proporcionar toda la documentación necesaria para desarrolladores, colaboradores y usuarios interesados en el proyecto.
+**YesFLix** es una plataforma web social diseñada para compartir tus gustos favoritos en películas, series y canciones. Cada usuario puede registrarse, crear un perfil y comenzar a compartir contenido en páginas dedicadas por categoría. Esta Wiki tiene como objetivo proporcionar toda la documentación necesaria para desarrolladores, colaboradores y usuarios interesados en el proyecto.
 
 ## 📌 ¿Qué es YesFLix?
 YesFLix es una aplicación web que permite a los usuarios:
