@@ -22,6 +22,9 @@ El sistema se compone de:
 
 * **Base de datos**: Sistema para almacenar usuarios y sus publicaciones.
 
+Puedes encontrar más detalles en las secciones correspondientes de esta Wiki:
+
+
 ## 🔍 Público Objetivo
 **YesFLix** está diseñado para:
 
